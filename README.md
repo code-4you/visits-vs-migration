@@ -29,6 +29,11 @@ Merged from the sibling maps' published data:
   the boundary between them. All values are model-based estimates.
 - Corridors with essentially no recorded visits but real migration (e.g.
   Bangladesh→Saudi Arabia) display as "10,000+" intensity.
+- Statistics quality is asymmetric: rich countries count both visits and
+  migrants well, while corridors between weak-statistics countries lean on
+  modeling. Part of why Africa runs hot on this map is that its *visits*
+  data is patchiest, deflating the denominator — read hot corridors between
+  weak-data countries as a sketch, not a figure.
 
 Rebuild with `python scripts/build.py` (requires the two sibling repos
 checked out alongside this one).
