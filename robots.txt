@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://code-4you.github.io/visits-vs-migration/sitemap.xml
